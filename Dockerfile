@@ -4,6 +4,7 @@ ENV container docker
 ENV LC_ALL C
 ENV DEBIAN_FRONTEND noninteractive
 
+LABEL org.opencontainers.image.source="https://github.com/gsmlg-ci/dell-poweredge"
 RUN apt update && apt install -y gnupg \
   && sed -i 's/# deb/deb/g' /etc/apt/sources.list \
   && apt-get install -y systemd systemd-sysv kmod \
